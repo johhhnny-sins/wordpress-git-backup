@@ -1,0 +1,33 @@
+# Daily backup of a WordPress site into this repo.
+# Copy this file to .github/workflows/backup.yml in a PRIVATE repo, next to wp_git_backup.py.
+# In that repo: Settings -> Secrets and variables -> Actions -> add WP_URL, WP_USER, WP_APP_PASSWORD.
+name: WordPress backup
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: wordpress-backup
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Stop if this repo is public
+        if: ${{ !github.event.repository.private }}
+        run: echo "::error::Drafts and private pages would become public. Make this repo private." && exit 1
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python wp_git_backup.py pull
+        env:
+          WP_URL: ${{ secrets.WP_URL }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+      - name: Save what changed
+        run: |
+          git add -A content
+          git diff --cached --quiet && exit 0
+          git -c user.name="wordpress-backup" -c user.email="actions@users.noreply.github.com" commit -m "Site content $(date -u +%F)"
+          git push
