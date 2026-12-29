@@ -15,6 +15,8 @@ WordPress Git Backup saves the text of your WordPress site as plain files, so Gi
 > [!NOTE]
 > **Early version (0.1).** This is a history of your text, not a full site backup. Keep your normal database and file backup too.
 
+![Demo: WordPress Git Backup](images/demo.gif)
+
 ## What has been tested
 
 | Setup | Status |
@@ -83,6 +85,17 @@ py wp_git_backup.py diff
 **Why do I get error 401 or 403?** Check the user name and password. Some hosts and security plugins also block the REST API.
 
 **Can I use a public repo?** Only without a password. With one, drafts and private pages are saved too.
+
+## More free tools
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive): Copy SD cards to two drives and verify every file
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure): Batch exposure and white balance in Lightroom Classic, learned from your own edits
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup): Find the RAW photos you never exported and move them aside
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker): Make delivered JPG photos about three times smaller, with undo
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup): Copy photos from an Android phone to a PC over USB, verified
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android): Turn off Android bloatware over ADB, no root, reversible
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv): Free up memory on a rooted LG webOS TV
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator): Turn foreign radio into text on your PC, with an MCP server for Claude
 
 ## Contributing
 

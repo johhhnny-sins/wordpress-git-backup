@@ -24,3 +24,5 @@ This repo saves the text of a WordPress site as files for Git. It only reads fro
 ## Editing this repo
 
 - `wp_git_backup.py` is the whole tool, standard library only. Every request must stay a GET. Tests: `python tests/test_wp_git_backup.py`.
+- `images/demo.gif` is a 10 to 15 second recording of real output. Record it again when the output changes.
+- “More free tools” lists the author’s other public tools. When a new one is published, add it here, in all 9 languages.

@@ -15,6 +15,8 @@ WordPress Git Backup आपकी WordPress साइट का टेक्स�
 > [!NOTE]
 > **शुरुआती संस्करण (0.1)।** यह आपके टेक्स्ट का इतिहास है, पूरी साइट का बैकअप नहीं। डेटाबेस और फ़ाइलों का अपना सामान्य बैकअप भी रखें।
 
+![डेमो: WordPress Git Backup](images/demo.gif)
+
 ## क्या-क्या जाँचा गया
 
 | सेटअप | नतीजा |
@@ -83,6 +85,17 @@ py wp_git_backup.py diff
 **401 या 403 त्रुटि क्यों आती है?** यूज़र नेम और पासवर्ड जाँचें। कुछ होस्टिंग और सुरक्षा प्लगइन REST API को रोकते भी हैं।
 
 **क्या सार्वजनिक रिपॉज़िटरी चल सकती है?** सिर्फ़ बिना पासवर्ड के। पासवर्ड के साथ ड्राफ़्ट और निजी पेज भी सेव होते हैं।
+
+## और मुफ़्त टूल
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.hi.md): SD कार्ड को दो ड्राइव पर कॉपी करता है और हर फ़ाइल जाँचता है
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.hi.md): Lightroom Classic में एक साथ कई फ़ोटो का एक्सपोज़र और व्हाइट बैलेंस, आपकी अपनी एडिटिंग से सीखकर
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.hi.md): वे RAW फ़ोटो ढूँढता है जिन्हें आपने कभी एक्सपोर्ट नहीं किया और उन्हें अलग रखता है
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.hi.md): डिलीवर की गई JPG फ़ोटो को लगभग एक तिहाई आकार का बनाता है, वापस लाने की सुविधा के साथ
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.hi.md): Android फ़ोन की फ़ोटो USB से PC पर कॉपी करता है और जाँचता है
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.hi.md): ADB से Android के बेकार ऐप बंद करता है, बिना रूट, वापस चालू किए जा सकते हैं
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.hi.md): रूट किए हुए LG webOS टीवी की मेमोरी खाली करता है
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.hi.md): विदेशी रेडियो को आपके PC पर टेक्स्ट में बदलता है, Claude के लिए MCP सर्वर के साथ
 
 ## योगदान दें
 

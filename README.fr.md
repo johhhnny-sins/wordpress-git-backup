@@ -15,6 +15,8 @@ WordPress Git Backup enregistre le texte de votre site WordPress dans de simples
 > [!NOTE]
 > **Première version (0.1).** C’est un historique de vos textes, pas une sauvegarde complète du site. Gardez aussi votre sauvegarde habituelle de la base de données et des fichiers.
 
+![Démonstration: WordPress Git Backup](images/demo.gif)
+
 ## Ce qui a été testé
 
 | Configuration | Résultat |
@@ -83,6 +85,17 @@ py wp_git_backup.py diff
 **Pourquoi une erreur 401 ou 403 ?** Vérifiez l’identifiant et le mot de passe. Certains hébergeurs et certaines extensions de sécurité bloquent l’API REST.
 
 **Puis-je utiliser un dépôt public ?** Seulement sans mot de passe. Avec, les brouillons et les pages privées sont aussi enregistrés.
+
+## D’autres outils gratuits
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.fr.md): Copie les cartes SD sur deux disques et vérifie chaque fichier
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.fr.md): Exposition et balance des blancs par lot dans Lightroom Classic, apprises de vos propres retouches
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.fr.md): Trouve les photos RAW jamais exportées et les met de côté
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.fr.md): Réduit les photos JPG livrées à environ un tiers, avec annulation
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.fr.md): Copie les photos d’un téléphone Android vers un PC en USB, avec vérification
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.fr.md): Désactive les applications inutiles d’Android via ADB, sans root, réversible
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.fr.md): Libère de la mémoire sur un téléviseur LG webOS rooté
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.fr.md): Transforme la radio étrangère en texte sur votre PC, avec un serveur MCP pour Claude
 
 ## Contribuer
 
