@@ -14,6 +14,12 @@
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="اترك إكرامية" height="46"></a>
 </p>
 
+**لماذا هذه الأداة**
+
+- **لا شيء يُثبَّت على موقعك**: تستخدم واجهة REST API الموجودة في WordPress
+- **للقراءة فقط**: لا تكتب شيئًا على موقعك أبدًا
+- **تُظهر ما تغيّر**: كل صفحة ملف نصي، فيعرض Git كل سطر معدّل
+
 > **إصدار مبكر (0.1).** هذا سجل لنصوصك وليس نسخة احتياطية كاملة للموقع. احتفظ أيضًا بنسختك المعتادة من قاعدة البيانات والملفات.
 
 ![عرض توضيحي: WordPress Git Backup](images/demo.gif)

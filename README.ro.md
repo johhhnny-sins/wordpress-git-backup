@@ -12,6 +12,12 @@ WordPress Git Backup salvează textul site-ului tău WordPress ca fișiere simpl
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Lasă un bacșiș" height="46"></a>
 </p>
 
+**De ce asta**
+
+- **Nimic de instalat pe site**: folosește REST API, care există deja în WordPress
+- **Doar citește**: nu scrie niciodată pe site
+- **Arată ce s-a schimbat**: fiecare pagină e un fișier text, iar Git arată fiecare rând modificat
+
 > [!NOTE]
 > **Versiune timpurie (0.1).** E un istoric al textelor, nu un backup complet al site-ului. Păstrează și backupul obișnuit, cu baza de date și fișierele.
 

@@ -12,6 +12,12 @@ WordPress Git Backup は、WordPress サイトの文章を普通のファイル�
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="チップを送る" height="46"></a>
 </p>
 
+**選ぶ理由**
+
+- **サイトへのインストールは不要**：WordPress 標準の REST API を使います
+- **読み取り専用**：サイトに書き込むことはありません
+- **変更点がわかる**：各ページがテキストファイルなので、Git で変更行を確認できます
+
 > [!NOTE]
 > **初期バージョン (0.1) です。** これは文章の履歴であり、サイト全体のバックアップではありません。データベースとファイルの通常のバックアップも続けてください。
 

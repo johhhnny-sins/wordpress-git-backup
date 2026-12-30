@@ -12,6 +12,12 @@ WordPress Git Backup은 WordPress 사이트의 글을 일반 파일로 저장해
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="팁 보내기" height="46"></a>
 </p>
 
+**이 도구를 고르는 이유**
+
+- **사이트에 설치할 것이 없음**: WordPress에 이미 있는 REST API를 씁니다
+- **읽기 전용**: 사이트에 아무것도 쓰지 않습니다
+- **무엇이 바뀌었는지 보여 줌**: 페이지마다 텍스트 파일이라 Git이 수정된 줄을 보여 줍니다
+
 > [!NOTE]
 > **초기 버전(0.1)입니다.** 글의 변경 기록이지 사이트 전체 백업이 아닙니다. 평소 하던 데이터베이스와 파일 백업도 계속하세요.
 

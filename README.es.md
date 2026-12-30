@@ -12,6 +12,12 @@ WordPress Git Backup guarda el texto de tu sitio WordPress en archivos sencillos
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Deja una propina" height="46"></a>
 </p>
 
+**Por qué esta**
+
+- **Nada que instalar en tu sitio**: usa la REST API que WordPress ya incluye
+- **Solo lee**: nunca escribe en tu sitio
+- **Muestra qué cambió**: cada página es un archivo de texto y Git enseña cada línea editada
+
 > [!NOTE]
 > **Versión inicial (0.1).** Es un historial de tus textos, no una copia completa del sitio. Mantén también tu copia habitual de la base de datos y los archivos.
 

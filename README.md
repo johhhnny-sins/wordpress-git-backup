@@ -12,6 +12,12 @@ WordPress Git Backup saves the text of your WordPress site as plain files, so Gi
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Leave a tip" height="46"></a>
 </p>
 
+**Why this one**
+
+- **Nothing to install on your site**: it uses the REST API that WordPress already has
+- **Only reads**: it never writes to your site
+- **Shows what changed**: every page is a text file, so Git shows each edited line
+
 > [!NOTE]
 > **Early version (0.1).** This is a history of your text, not a full site backup. Keep your normal database and file backup too.
 

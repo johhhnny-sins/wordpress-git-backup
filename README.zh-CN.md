@@ -12,6 +12,12 @@ WordPress Git Backup 把 WordPress 网站的文字内容保存为普通文件，
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="打赏支持" height="46"></a>
 </p>
 
+**为什么选它**
+
+- **网站上无需安装任何东西**：使用 WordPress 自带的 REST API
+- **只读**：绝不会向你的网站写入内容
+- **清楚显示变化**：每个页面都是文本文件，Git 会显示每一行修改
+
 > [!NOTE]
 > **早期版本 (0.1)。** 它保存的是文字的历史版本，不是整站备份。请继续保留常规的数据库和文件备份。
 

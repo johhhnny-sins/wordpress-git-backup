@@ -12,6 +12,12 @@ WordPress Git Backup आपकी WordPress साइट का टेक्स�
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="टिप देकर सहयोग करें" height="46"></a>
 </p>
 
+**यही क्यों**
+
+- **साइट पर कुछ इंस्टॉल नहीं**: WordPress में पहले से मौजूद REST API इस्तेमाल करता है
+- **सिर्फ़ पढ़ता है**: आपकी साइट पर कभी कुछ नहीं लिखता
+- **दिखाता है कि क्या बदला**: हर पेज एक टेक्स्ट फ़ाइल है, इसलिए Git हर बदली लाइन दिखाता है
+
 > [!NOTE]
 > **शुरुआती संस्करण (0.1)।** यह आपके टेक्स्ट का इतिहास है, पूरी साइट का बैकअप नहीं। डेटाबेस और फ़ाइलों का अपना सामान्य बैकअप भी रखें।
 
