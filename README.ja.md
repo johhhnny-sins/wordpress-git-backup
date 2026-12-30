@@ -76,6 +76,16 @@ py wp_git_backup.py diff
 
 > AGENTS.md を読んで、まずシミュレーションを実行し、結果を説明してください。変更する前に必ず確認してください。
 
+## ほかのツールとの比較
+
+| ツール | サイトにインストールするもの |
+|---|---|
+| **WordPress Git Backup** | **なし** |
+| [Content Version for Git](https://wordpress.org/plugins/content-version-for-git/) | プラグイン |
+| [UpdraftPlus 1.26.17](https://wordpress.org/plugins/updraftplus/) | プラグイン、7.6 MB |
+
+2026 年 12 月 30 日に確認。UpdraftPlus はデータベースとファイルを含むサイト全体をバックアップします。このツールが保存するのは固定ページ、投稿、メニューだけなので、完全なバックアップも続けてください。
+
 ## よくある質問
 
 **古い版に戻せますか？** いいえ。Git で古いファイルを開き、文章をコピーして WordPress のエディターに貼り付けてください。

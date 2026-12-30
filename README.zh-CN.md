@@ -76,6 +76,16 @@ py wp_git_backup.py diff
 
 > 阅读 AGENTS.md。先运行模拟，向我解释结果，在做任何更改之前先问我。
 
+## 与其他工具对比
+
+| 工具 | 需要安装到网站上的内容 |
+|---|---|
+| **WordPress Git Backup** | **无需安装** |
+| [Content Version for Git](https://wordpress.org/plugins/content-version-for-git/) | 一个插件 |
+| [UpdraftPlus 1.26.17](https://wordpress.org/plugins/updraftplus/) | 一个插件，7.6 MB |
+
+核对日期：2026 年 12 月 30 日。UpdraftPlus 会备份整个网站，包括数据库和文件。本工具只保存页面、文章和菜单，因此仍需保留完整备份。
+
 ## 常见问题
 
 **可以恢复旧版本吗？** 不可以。请在 Git 中打开旧文件，复制文字，再粘贴到 WordPress 编辑器中。

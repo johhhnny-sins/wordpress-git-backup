@@ -76,6 +76,16 @@ py wp_git_backup.py diff
 
 > Citește AGENTS.md. Rulează simularea, explică-mi rezultatul și întreabă-mă înainte să schimbi ceva.
 
+## Față de alte programe
+
+| Unealtă | Ce se instalează pe site |
+|---|---|
+| **WordPress Git Backup** | **Nimic** |
+| [Content Version for Git](https://wordpress.org/plugins/content-version-for-git/) | Un plugin |
+| [UpdraftPlus 1.26.17](https://wordpress.org/plugins/updraftplus/) | Un plugin, 7,6 MB |
+
+Verificat pe 30 decembrie 2026. UpdraftPlus salvează tot site-ul, cu baza de date și fișierele. Unealta aceasta păstrează doar paginile, articolele și meniurile, deci ai nevoie și de un backup complet.
+
 ## Întrebări frecvente
 
 **Poate pune la loc o versiune veche?** Nu. Deschizi fișierul vechi în Git, copiezi textul și îl lipești în editorul WordPress.

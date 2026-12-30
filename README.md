@@ -76,6 +76,16 @@ py wp_git_backup.py diff
 
 > Read AGENTS.md. Run the simulation, explain the result, and ask me before you change anything.
 
+## How it compares
+
+| Tool | Installed on your site |
+|---|---|
+| **WordPress Git Backup** | **Nothing** |
+| [Content Version for Git](https://wordpress.org/plugins/content-version-for-git/) | A plugin |
+| [UpdraftPlus 1.26.17](https://wordpress.org/plugins/updraftplus/) | A plugin, 7.6 MB |
+
+Checked on 30 December 2026. UpdraftPlus backs up the whole site, with its database and files. This tool saves only pages, posts and menus, so keep a full backup too.
+
 ## FAQ
 
 **Can it put an old version back?** No. Open the old file in Git, copy the text and paste it into the WordPress editor.
